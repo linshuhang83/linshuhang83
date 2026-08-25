@@ -31,12 +31,42 @@ I'm pursuing a master's degree in Communication at Xiamen University and am open
 
 ## Product & Technical Toolkit
 
-| Product | Research & Data | Prototyping & Delivery | Technical |
-| --- | --- | --- | --- |
-| Requirement discovery | User interviews | PRDs & acceptance criteria | AI agents & prompt design |
-| Product strategy | Competitive analysis | User and process flows | Swift / SwiftUI |
-| Prioritization | Experiment design | Interactive prototypes | Python / FastAPI |
-| Success metrics | Excel / SPSS / SQL | Git / GitHub / Vercel | SQLite / REST APIs |
+#### 🧭 Product
+
+![Requirement Discovery](https://img.shields.io/badge/Requirement_Discovery-2563EB?style=for-the-badge&logo=googleforms&logoColor=white)
+![Product Strategy](https://img.shields.io/badge/Product_Strategy-2563EB?style=for-the-badge&logo=producthunt&logoColor=white)
+![Prioritization](https://img.shields.io/badge/Prioritization-2563EB?style=for-the-badge&logo=todoist&logoColor=white)
+![Success Metrics](https://img.shields.io/badge/Success_Metrics-2563EB?style=for-the-badge&logo=googleanalytics&logoColor=white)
+
+#### 🔎 Research & Data
+
+![User Interviews](https://img.shields.io/badge/User_Interviews-0F766E?style=for-the-badge&logo=googlemeet&logoColor=white)
+![Competitive Analysis](https://img.shields.io/badge/Competitive_Analysis-0F766E?style=for-the-badge&logo=similarweb&logoColor=white)
+![Experiment Design](https://img.shields.io/badge/Experiment_Design-0F766E?style=for-the-badge&logo=googleoptimize&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![SPSS](https://img.shields.io/badge/SPSS-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+
+#### ✏️ Prototyping & Delivery
+
+![PRDs](https://img.shields.io/badge/PRDs-6D28D9?style=for-the-badge&logo=notion&logoColor=white)
+![Acceptance Criteria](https://img.shields.io/badge/Acceptance_Criteria-6D28D9?style=for-the-badge&logo=testrail&logoColor=white)
+![User & Process Flows](https://img.shields.io/badge/User_&_Process_Flows-6D28D9?style=for-the-badge&logo=mermaid&logoColor=white)
+![Interactive Prototypes](https://img.shields.io/badge/Interactive_Prototypes-6D28D9?style=for-the-badge&logo=figma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+#### ⚙️ Technical
+
+![AI Agents](https://img.shields.io/badge/AI_Agents-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Prompt Design](https://img.shields.io/badge/Prompt_Design-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
 
 ## Currently
